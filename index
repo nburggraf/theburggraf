@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nick Burgraff | MarTech & Braze</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo-link">
+      <img src="logo.jpg" alt="Logo">
+      Nick Burgraff
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="professional.html">Professional</a>
+      <a href="feed.html">Feed</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="logo.jpg" alt="Personal Logo">
+      <h1>Nick Burgraff</h1>
+      <p>MarTech specialist helping brands deliver better customer experiences with Braze. Based in Tennessee. Building at Stitch Consulting Services.</p>
+    </section>
+
+    <section class="bio">
+      <h2>Who I Am</h2>
+      <p>I work in MarTech services sales at Stitch Consulting Services, with a deep focus on Braze. I help QSR, financial services, and other B2C brands unlock real-time customer engagement — from migrations and strategy to campaign optimization that actually moves the needle.</p>
+      <p style="margin-top: 1rem;">Outside of work I’m a husband and dad of three young kids, a hands-on DIYer, and someone who thinks a lot about how technology, markets, and real life intersect. This site is where the professional and the personal can sit next to each other without the LinkedIn filter.</p>
+      <p style="margin-top: 1rem;"><strong>Stitch Consulting Services</strong> · Braze Platinum / Orbit Partner · Tennessee</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Nick Burgraff · theburggraf.com
+  </footer>
+</body>
+</html>
